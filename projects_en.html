@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/index.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-accent"></div>
+    <div class="container header-inner">
+      <div class="aux-nav" aria-label="Auxiliary navigation">
+        <a href="index_en.html" class="brand"><img src="assets/logo.png" alt="Logo"></a>
+        <a href="projects.html" title="French"><img src="https://flagcdn.com/w20/fr.png" alt="FR" class="flag"></a>
+        <a href="projects_en.html" title="English"><img src="https://flagcdn.com/w20/gb.png" alt="EN" class="flag"></a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">|||</button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index_en.html">Home</a>
+        <a href="projects_en.html">Portfolio</a>
+        <a href="benevolat_en.html">Volunteering</a>
+        <a href="contact_en.html">Contact</a>
+        <a href="apropos_en.html">About Me</a>
+      </nav>
+    </div>
+  </header>
+
+<main class="container">
+  <h1>Portfolio</h1>
+
+  <!-- Project 7 -->
+  <div class="card-row">
+    <h2>R&D in Solving Quantum Chemistry Problems via Quantum Computing</h2>
+    <div class="project-content">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> 3rd-year engineering internship, <strong>Michelin</strong> (French tire manufacturer), <strong>LIMOS</strong> (Computer Science, Modeling and Systems Optimization Lab) and <strong>LPC</strong> (Physics Lab of Clermont). An interdisciplinary internship at the intersection of software development, quantum computing, and quantum chemistry.</p>
+        <p><strong>Objective:</strong> understand and address the intersection between three fields:
+          <ul>
+            <li><strong>Classical Computing:</strong> combinatorial optimization problem-solving</li>
+            <li><strong>Quantum Computing:</strong> development and implementation of variational quantum circuits</li>
+            <li><strong>Quantum Chemistry:</strong> molecular energy calculations and understanding of underlying concepts</li>
+          </ul>
+        </p>
+        <p>This involved developing <strong>classical methods</strong> in <em>Matlab</em> and implementing <strong>quantum approaches</strong> like <em>QPE</em> and <em>VQE</em> in <em>Python</em> using <em>Qiskit</em> (IBM’s superconducting quantum computing SDK) and <em>Perceval</em> (Quandela’s photonic quantum computing SDK).</p>
+        <p>The internship concluded with a <strong>popularized presentation</strong> at the <strong>22th EU/ME Meeting x Quantum School</strong>.</p>
+        <p><strong>Keywords:</strong> Quantum Computing, Development, Combinatorial Optimization, Quantum Chemistry, Variational Algorithms, Matlab, Python, Qiskit, Perceval</p>
+        <p><strong>Duration:</strong> 6 months</p>
+        <a href="assets/Perrier_Romain_rapport-stage.pdf" class="btn">Internship Report</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 6 -->
+  <div class="card-row">
+    <h2>Data Encoding for Quantum Machine Learning</h2>
+    <div class="project-content">
+      <img src="assets/quantum_project.jpeg" alt="Quantum Computing Research Project">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> 3rd-year engineering project at <strong>LIMOS</strong> and <strong>LPC</strong>, conducted alongside coursework.</p>
+        <p><strong>Objective:</strong> get familiar with quantum computing concepts while exploring ways to <strong>encode data</strong> on a quantum machine using auxiliary qubit registers.</p>
+        <p>The project explored several encoding strategies:
+          <ul>
+            <li><strong>Angle</strong> encoding</li>
+            <li><strong>Bitstring</strong> encoding</li>
+            <li><strong>Amplitude</strong> encoding (main focus)</li>
+          </ul>
+        </p>
+        <p>The main focus was amplitude encoding using auxiliary qubit registers to load information into a primary register, optimizing circuit depth. Implementation was done in <em>Qiskit</em>.</p>
+        <p><strong>Keywords:</strong> Quantum Computing, Data Encoding, Machine Learning, Qiskit</p>
+        <p><strong>Duration:</strong> 4 months</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 5 -->
+  <div class="card-row">
+    <h2>Comparative Judgment Package Implementation</h2>
+    <div class="project-content">
+      <img src="assets/stage_zz2.PNG" alt="Trinity College Internship">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> 2nd-year engineering internship at <strong>Trinity College Dublin</strong>, within the <em>RAIL (Robotics and Innovation Lab)</em>.</p>
+        <p><strong>Objective:</strong> develop and evaluate a new comparative judgment method, comparing it with existing approaches:
+          <ul>
+            <li>Non-comparative baseline method</li>
+            <li>Adaptive Comparative Judgment (ACJ)</li>
+            <li>The new method developed during the internship</li>
+          </ul>
+        </p>
+        <p>The method used <strong>information theory</strong> to select items to compare in each iteration, maximizing the information gain for the ranking algorithm. I developed a <strong>Python package</strong> to implement and analyze these methods, simulate automatic evaluations, and optimize associated algorithms.</p>
+        <p>The internship was completed with distinction.</p>
+        <p><strong>Keywords:</strong> Comparative Judgment, Information Theory, Python, SQL</p>
+        <p><strong>Duration:</strong> 4 months</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 4 -->
+  <div class="card-row">
+    <h2>Subspace Fuzzy Clustering</h2>
+    <div class="project-content">
+      <img src="assets/projet_zz2.PNG" alt="Fuzzy Clustering">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> 2nd-year project at <strong>LIMOS</strong>, conducted in pairs.</p>
+        <p><strong>Objective:</strong> analyze and compare different subspace fuzzy clustering methods (<strong>FCM</strong>).</p>
+        <p>Implemented algorithms include:
+          <ul>
+            <li><strong>WFCM</strong> (Weighted Fuzzy C-Means)</li>
+            <li><strong>SCAD</strong> (Subspace Clustering with Automatic Dimension detection)</li>
+          </ul>
+        </p>
+        <p>Evaluation metrics used:
+          <ul>
+            <li>Adjusted Rand Index (ARI)</li>
+            <li>Modified Partition Coefficient (MPC)</li>
+          </ul>
+        </p>
+        <p>Critical difference diagrams were created for each metric. All implementations in <em>Python</em>.</p>
+        <p><strong>Keywords:</strong> Machine Learning, Fuzzy Clustering, Statistics, Python</p>
+        <p><strong>Duration:</strong> 3 weeks</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 2 -->
+  <div class="card-row">
+    <h2>Rule Learning</h2>
+    <div class="project-content">
+      <img src="assets/projet_zz1.png" alt="Rule Learning">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> 1st-year end-of-year project conducted in a group of three. The project has two phases: one week of individual exploration and one week of collaborative optimization.</p>
+
+        <p><strong>Phase 1:</strong> exploring <strong>rule learning</strong> methods through open problems. Implemented small graph-based games and experimented with ant colony algorithm and simulated annealing.</p>
+
+        <p><strong>Phase 2:</strong> designed a game and optimized the score. The agent moved at constant speed to collect items:
+          <ul>
+            <li>High-value items increased score but slowed the agent</li>
+            <li>Some negative-value items increased the agent's speed</li>
+          </ul>
+        </p>
+        <p>Simulated annealing combined with simple rules was used to find an optimal strategy.</p>
+        <p><strong>Keywords:</strong> Rule Learning, Graph Theory, Simulated Annealing, Optimization, C</p>
+        <p><strong>Duration:</strong> 2 weeks</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 1 -->
+  <div class="card-row">
+    <h2>Simulation of a Tobacco-Dependent Population</h2>
+    <div class="project-content">
+      <img src="assets/tipe.PNG" alt="Tobacco Dependency Simulation">
+      <div class="project-text">
+        <p><strong>Academic context:</strong> Personal Supervised Initiative Work (TIPE) in MP preparatory class (Math-Physics), focused on health-prevention.</p>
+        <p><strong>Objective:</strong> model and predict the evolution of a tobacco-dependent population using a <strong>probabilistic psychological model</strong> (Prochaska & Di Clemente) represented by <strong>Markov chains</strong>, showing transitions between states (non-smoker, occasional smoker, addicted, quitting, etc.).</p>
+        <p>Implementation:
+          <ul>
+            <li>Constructed a Markov model for dependence and cessation dynamics</li>
+            <li>Defined transition probabilities from literature data</li>
+            <li>Simulated population evolution in <strong>Python</strong></li>
+            <li>Analyzed scenarios based on public policies or behavioral changes</li>
+          </ul>
+        </p>
+        <p><strong>Keywords:</strong> Markov Process, Modeling, Probability, Python</p>
+        <p><strong>Duration:</strong> 1 year</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+</body>
+</html>

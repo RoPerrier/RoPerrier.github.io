@@ -1,0 +1,185 @@
+<!-- Ce site est librement inspiré de celui de Maurin Gilles : https://maurin.info/index.html -->
+<!-- Les logos de drapeaux viennent de : https://flagpedia.net -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/index.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-accent"></div>
+    <div class="container header-inner">
+      <nav class="aux-nav" aria-label="Auxiliary navigation">
+        <a href="index.html" class="brand"><img src="assets/logo.png" alt="Logo"></a>
+        <a href="projects.html" title="French"><img src="https://flagcdn.com/w20/fr.png" alt="FR" class="flag"></a>
+        <a href="projects_en.html" title="English"><img src="https://flagcdn.com/w20/gb.png" alt="EN" class="flag"></a>
+      </nav>
+      <button class="nav-toggle" aria-label="Menu">|||</button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="projects.html">Portfolio</a>
+        <a href="benevolat.html">Bénévolat</a>
+        <a href="contact.html">Contact</a>
+        <a href="apropos.html">Qui suis-je ?</a>
+      </nav>
+    </div>
+  </header>
+
+<main class="container">
+  <h1>Portfolio</h1>
+
+  <!-- Projet 7 -->
+  <div class="card-row">
+    <h2>R&D en résolution de problèmes de chimie quantique via l'informatique quantique</h2>
+    <div class="project-content">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> stage de 3<sup>e</sup> année d'école d'ingénieur, <strong>Michelin</strong> (manufacture Francaise des pneumatiques Michelin), <strong>LIMOS</strong> (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes) et <strong>LPC</strong> (Laboratoire de Physique de Clermont). Stage interdisciplinaire à la croisée du développement informatique, de l'informatique quantique et de la chimie quantique.</p>
+        <p><strong>Objectif :</strong> comprendre et traiter le point d'intersection entre trois domaines :  
+          <ul>
+            <li><strong>Informatique classique</strong> : résolution de problèmes d'optimisation combinatoire</li>
+            <li><strong>Informatique quantique</strong> : développement et implémentation de circuits quantiques variationnels</li>
+            <li><strong>Chimie quantique</strong> : calcul de l'énergie de molécules et maîtrise des concepts sous-jacents</li>
+          </ul>
+        </p>
+        <p>Cela s'est concrétisé par le développement de <strong>méthodes classiques</strong> de résolution en <em>Matlab</em> et la mise en place d'<strong>approches quantiques</strong> telles que <em>QPE</em> et <em>VQE</em> en <em>Python</em>, à l'aide des frameworks <em>Qiskit</em> (SDK dévellopé par <strong>IBM</strong> avec un paradigme de machine supraconductrice) et <em>Perceval</em> (SDK dévellopé par <strong>Quandela</strong> avec un paradigme de machine photonique).</p>
+        <p>Ce stage s'est conclu par une <strong>présentation vulgarisée</strong> du problème lors d'une session de l'événement <strong>22th EU/ME Meeting x Quantum School</strong>.</p>
+        <p><strong>Mots-clés :</strong> Informatique quantique, Développement, Optimisation combinatoire, Chimie quantique, Algorithmes variationnels, Matlab, Python, Qiskit, Perceval</p>
+        <p><strong>Durée :</strong> 6 mois</p>
+        <a href="assets/Perrier_Romain_rapport-stage.pdf" class="btn">Rapport biffé</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projet 6 -->
+  <div class="card-row">
+    <h2>Encodage de données pour le machine learning en informatique quantique</h2>
+    <div class="project-content">
+      <img src="assets/quantum_project.jpeg" alt="Projet de recherche informatique quantique">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> projet de 3<sup>e</sup> année d'école d'ingénieur, <strong>LIMOS</strong> (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes) et <strong>LPC</strong> (Laboratoire de Physique de Clermont). Projet de recherche réalisé en parallèle de mes cours.</p>
+        <p><strong>Objectif :</strong> me familiariser avec les concepts de l'informatique quantique tout en explorant différentes manières d'<strong>encoder des données</strong> sur une machine quantique, notamment via l'utilisation de registres auxiliaires.</p>
+        <p>Le projet a étudié plusieurs stratégies d'encodage :  
+          <ul>
+            <li>Encodage dans les <strong>angles</strong></li>
+            <li>Encodage en <strong>bitstring</strong></li>
+            <li>Encodage en <strong>amplitude</strong>, approfondi dans le cadre du projet</li>
+          </ul>
+        </p>
+        <p>La partie principale du travail s'est concentrée sur l'encodage en amplitude, avec l'implémentation d'une méthode utilisant des registres auxiliaires de qubits pour charger l'information dans un registre principal. Cette approche a permis d'optimiser la profondeur des circuits quantiques. L'ensemble du projet a été implémenté en <em>Qiskit</em>.</p>
+        <p><strong>Mots-clés :</strong> Informatique quantique, Encodage, Machine Learning, Qiskit</p>
+        <p><strong>Durée :</strong> 4 mois</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projet 5 -->
+  <div class="card-row">
+    <h2>Implémentation d'un paquet de Jugement comparatif</h2>
+    <div class="project-content">
+      <img src="assets/stage_zz2.PNG" alt="Stage Trinity College">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> stage de 2<sup>e</sup> année d'école d'ingénieur, <strong>Trinity College Dublin</strong>, réalisé au sein du laboratoire <em>RAIL (Robotics and Innovation Lab)</em>.</p>
+        <p><strong>Objectif :</strong> développer et évaluer une nouvelle méthode de jugement comparatif</strong>, en la confrontant à des approches existantes telles que :  
+          <ul>
+            <li>une méthode brute non comparative</li>
+            <li>l'<em>Adaptive Comparative Judgment (ACJ)</em></li>
+            <li>et la méthode inédite conçue dans le cadre du stage</li>
+          </ul>
+        </p>
+        <p>La méthode proposée reposait sur la <strong>théorie de l'information</strong> afin de sélectionner, à chaque itération, les éléments à comparer. L'objectif était de maximiser l'information extraite pour améliorer la performance de l'algorithme de classement.  
+        J'ai ainsi développé un <strong>paquet Python</strong> permettant :  
+          <ul>
+            <li>l'implémentation et l'analyse des différentes méthodes de jugement comparatif</li>
+            <li>la simulation d'évaluations automatiques</li>
+            <li>et l'optimisation des algorithmes associés</li>
+          </ul>
+        </p>
+        <p>Le stage a été obtenu avec les félicitations du jury.</p>
+        <p><strong>Mots-clés :</strong> Jugements comparatifs, Théorie de l'information, Python, SQL</p>
+        <p><strong>Durée :</strong> 4 mois</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Projet 4 -->
+  <div class="card-row">
+    <h2>Clustering flou de sous-espaces</h2>
+    <div class="project-content">
+      <img src="assets/projet_zz2.PNG" alt="Clustering Flou">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> projet de 2<sup>e</sup> année d'école d'ingénieur, réalisé au <strong>LIMOS</strong> (Laboratoire d'Informatique, de Modélisation et d'Optimisation des Systèmes). Projet réalisé en binôme.</p>
+        <p><strong>Objectif :</strong> analyser et comparer différentes méthodes de clustering flou de sous-espaces (<strong>FCM</strong>).</p>
+        <p>Nous avons implémenté plusieurs algorithmes de clustering flou, notamment :  
+          <ul>
+            <li><strong>WFCM</strong> (Weighted Fuzzy C-Means)</li>
+            <li><strong>SCAD</strong> (Subspace Clustering with Automatic Dimension detection)</li>
+          </ul>
+        </p>
+        <p>Ces méthodes ont été évaluées sur différents jeux de données en utilisant plusieurs <strong>métriques</strong> :  
+          <ul>
+            <li><em>Adjusted Rand Index (ARI)</em>,</li>
+            <li><em>Modified Partition Coefficient (MPC)</em>.</li>
+          </ul>
+        </p>
+        <p>Pour chaque critère, nous avons réalisé un <strong>diagramme de différences critiques</strong> afin de comparer statistiquement les performances des algorithmes.  
+        Tous les développements ont été effectués en <em>Python</em>.</p>
+        <p><strong>Mots-clés :</strong> Machine Learning, Fuzzy Clustering, Statistique, Python</p>
+        <p><strong>Durée :</strong> 3 semaines</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Projet 2 -->
+  <div class="card-row">
+    <h2>Apprentissage de règles</h2>
+    <div class="project-content">
+      <img src="assets/projet_zz1.png" alt="Apprentissage de règles">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> projet de fin de 1<sup>re</sup> année d'école d'ingénieur réalisé en trinôme. Le projet se déroule en deux phases : une première semaine individuelle d'exploration et une seconde semaine collaborative autour d'un problème d'optimisation.</p>
+
+        <p><strong>Phase 1 :</strong> exploration de méthodes d'<strong>apprentissage de règles</strong> à travers une série de problèmes ouverts. Nous avons implémenté de petits jeux basés sur les <strong>graphes</strong> afin de nous familiariser avec des approches comme l'<strong>algorithme des fourmis</strong> et le <strong>recuit simulé</strong>.</p>
+
+        <p><strong>Phase 2 :</strong> conception d'un jeu et optimisation du score. L'agent se déplaçe à vitesse constante dans une fenêtre pour collecter des objets.</p>  
+        <ul>
+            <li>Les objets de grande valeur augmentaient fortement le score mais réduisaient la vitesse.</li>
+            <li>Certains objets avaient une valeur négative, mais accéléraient l'agent.</li>
+        </ul> 
+        <p>Nous avons utilisé le <strong>recuit simulé</strong> combiné à un ensemble de règles simples pour trouver une stratégie optimale.</p>
+        <p><strong>Mots-clés :</strong> Apprentissage, Théorie des graphes, Recuit simulé, Optimisation, C</p>
+        <p><strong>Durée :</strong> 2 semaines</p>
+      </div>
+    </div>
+  </div>
+
+
+    <!-- Projet 1 -->
+  <div class="card-row">
+    <h2>Simulation d'une population dépendante au tabac</h2>
+    <div class="project-content">
+      <img src="assets/tipe.PNG" alt="Simulation population dépendante">
+      <div class="project-text">
+        <p><strong>Contexte académique :</strong> Travail d'Initiative Personnelle Encadré (TIPE) réalisé en classe préparatoire MP (Maths-Physique). Le projet s'inscrivait dans la thématique santé-prévention.</p>
+        <p><strong>Objectif :</strong> modéliser et prédire l'évolution d'une population dépendante à la consommation de tabac. L'approche reposait sur un <strong>modèle psychologique probabiliste</strong> (Prochaska et Di Clemente) pouvant être représenté à l'aide des <strong>chaînes de Markov</strong>. Il représentait les transitions possibles entre différents états (non-fumeur, fumeur occasionnel, dépendant, sevré, etc.).</p>
+        <p>Réalisation :</p> 
+          <ul>
+            <li>Construction d'un modèle markovien pour décrire les dynamiques de dépendance et de sevrage.</li>
+            <li>Définition de probabilités de transition basées sur des données issues de la littérature scientifique.</li>
+            <li>Simulation en <strong>Python</strong> pour analyser l'évolution de la population sur plusieurs générations.</li>
+            <li>Étude de scénarios d'évolution en fonction de politiques publiques ou de changements comportementaux.</li>
+          </ul>
+        <p><strong>Mots-clés :</strong> Processus markovien, Modélisation, Probabilités, Python</p>
+        <p><strong>Durée :</strong> 1 an</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+</body>
+</html>
